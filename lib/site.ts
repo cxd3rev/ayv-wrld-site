@@ -14,7 +14,7 @@ export const links = {
   // PLACEHOLDER: replace with the live One Man Army Stack course URL.
   course: "#course",
   diliPaints: "https://dilipaints.be/",
-  rated: "https://rated-ivory.vercel.app/",
+  rated: "https://ratedrap.com/",
   email: "info@ayvwrld.com",
   phone: "0468 56 33 64",
   phoneTel: "+32468563364",

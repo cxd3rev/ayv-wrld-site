@@ -66,7 +66,7 @@ export const hubLogos: HubLogo[] = [
     // PLACEHOLDER: Rated description.
     description: "Rate and rank your favorite hip-hop albums.",
     status: "live",
-    href: "https://rated-ivory.vercel.app/",
+    href: "https://ratedrap.com/",
     z: 2,
     desktop: { x: 67.05, y: 58.0, w: 21.99, rot: 0 },
     mobile: { x: 67.05, y: 58.0, w: 21.99, rot: 0 },
